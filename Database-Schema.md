@@ -1,0 +1,1 @@
+![space-bnb-schema](https://raw.githubusercontent.com/camillanatalietasha/SpaceBnB/main/assets/schemas/drk-airbnb-databse-schema.png)
